@@ -1,0 +1,1 @@
+Public case study only. Commercial source and internal documentation remain private. All rights to original product and media are reserved by their respective owners. English text prepared with assistance. No license to reproduce the commercial products is granted.
